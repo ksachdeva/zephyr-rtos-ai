@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.12'",
@@ -1142,6 +1142,7 @@ wheels = [
 name = "libusbsio"
 version = "2.2.0"
 source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/44/3b/6c3a00c06233baea297c8d663007cd337277c09292f672c962cfb414a08b/libusbsio-2.2.0.tar.gz", hash = "sha256:cece0b5f24d0ceb52b7a9a7864423ed2b12ae45d4101716619a13ce4a2c8ab00", size = 266608, upload-time = "2026-05-12T07:26:53.494Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/5c/31/13512819a684065d0ad3c49dcfc9e1c2ca579d6b4d2781c982908a860857/libusbsio-2.2.0-py3-none-any.whl", hash = "sha256:875ce35b8f5e076e016eb0c2d927e3a89d9d809058855a303225e03cd57b9197", size = 271535, upload-time = "2025-11-03T11:36:57.472Z" },
 ]
@@ -3179,7 +3180,7 @@ wheels = [
 
 [[package]]
 name = "zephyr-rtos-ai"
-version = "0.0.1"
+version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "pydantic" },
