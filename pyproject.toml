@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "Sachdeva, Kapil"}
 ]
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 dependencies = [
     "pydantic>=2.12.5",
     "typer>=0.16.0",
@@ -17,7 +17,6 @@ classifiers = [
   "Intended Audience :: Developers",
   "Programming Language :: Python",
   "Programming Language :: Python :: 3",
-  "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: 3.14",
@@ -103,7 +102,7 @@ dev = [
 [tool.ruff]
 line-length = 120
 fix = true
-target-version = "py311"
+target-version = "py312"
 
 [tool.ruff.format]
 docstring-code-format = true
@@ -121,7 +120,7 @@ extend-immutable-calls = ["fastapi.Depends", "fastapi.params.Depends", "fastapi.
 
 [tool.mypy]
 strict = true
-python_version = "3.11"
+python_version = "3.12"
 ignore_missing_imports = true
 
 # from https://blog.wolt.com/engineering/2021/09/30/professional-grade-mypy-configuration/
